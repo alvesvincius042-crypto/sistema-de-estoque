@@ -1,0 +1,7 @@
+# Dados de conexão locais (podem conter senha)
+config.ini
+
+# Python e IDE
+__pycache__/
+.venv/
+.idea/
